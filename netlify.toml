@@ -1,0 +1,12 @@
+# The app lives in tyrehub/project: a Vite + React + TypeScript site built with npm.
+[build]
+  base = "tyrehub/project"
+  # Install dependencies from the lockfile first so the build never depends on a
+  # separate install step having run (otherwise: "vite: not found").
+  command = "npm ci && npm run build"
+  # Relative to the base directory (Vite's default output folder).
+  publish = "dist"
+
+[build.environment]
+  # Vite 7 requires Node.js 20.19+ or 22.12+.
+  NODE_VERSION = "22"
