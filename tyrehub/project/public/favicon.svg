@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f53434"/>
+      <stop offset="100%" stop-color="#d62828"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0f1216"/>
+  <!-- Outer tyre -->
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#2a3038" stroke-width="7"/>
+  <!-- Tread pattern -->
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#f53434" stroke-width="2" stroke-dasharray="8 5"/>
+  <!-- Inner rim -->
+  <circle cx="32" cy="32" r="15" fill="none" stroke="url(#rimGrad)" stroke-width="2.5"/>
+  <!-- Hub -->
+  <circle cx="32" cy="32" r="10" fill="url(#rimGrad)"/>
+  <!-- TH monogram -->
+  <text x="32" y="37" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="11" fill="#0f1216">TH</text>
+</svg>
